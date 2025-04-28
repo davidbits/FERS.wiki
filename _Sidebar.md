@@ -1,7 +1,16 @@
 # Navigation
 
 *   [[Home]]
+
 ---
+
+<details>
+<summary>
+FERS Functionality
+</summary>
+
+[[Functionality Overview]]
+
 **Core Simulation Models & Physics**
 *   [[Radar Modes]]
 *   [[Target Models]]
@@ -31,3 +40,5 @@
 *   [[Output Generation Effects]]
 *   [[Python Integration]]
 *   [[KML Visualizer]]
+
+</details>
