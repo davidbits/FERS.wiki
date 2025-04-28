@@ -5,4 +5,4 @@ Describes the models used to represent radar targets within the simulation, incl
 *   [[Constant Fluctuation Model]]
 *   [[Chi-Square Fluctuation Model]]
 *   [[Clutter Simulation via Targets]]
-*   [[Target Polarization Model]]
+*   [[Target Polarization]]
