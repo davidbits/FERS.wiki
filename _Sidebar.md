@@ -2,19 +2,19 @@
 
 *   [[Home]]
 ---
-*   **Core Simulation**
+**Core Simulation**
 *   [[Radar Modes]]
 *   [[Target Models]]
 *   [[Antenna Models]]
 
 ---
 
-*   **Infrastructure & I/O**
+**Infrastructure & I/O**
 *   [[Output Generation]]
 *   [[XML Parsing]]
 
 ---
 
-*   **Utilities**
+**Utilities**
 *   [[KML Visualizer]]
 *   [[Signal Processing Utilities]]
