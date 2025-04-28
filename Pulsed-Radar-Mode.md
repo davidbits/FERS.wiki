@@ -1,7 +1,3 @@
-# Pulsed Radar Mode
-
-**Status:** Implemented
-
 ## Description
 Defined via XML `type="pulsed"`. The `Transmitter` schedules pulses based on the configured PRF. The actual baseband waveform shape and details are defined externally and loaded into a `RadarSignal` object (typically from a file).
 
@@ -26,10 +22,9 @@ Defined via XML `type="pulsed"`. The `Transmitter` schedules pulses based on the
 *   `RadarSignal` class
 *   `Signal` class
 *   `Timing` class
-*   [[XML Parsing#Transmitter Loading (<transmitter>)]]  (Link to specific section on another page)
+*   [[XML Parsing]]
 *   [[Pulse Handling]]
 
 ## Validation Status
 *   Basic run completion tested in regression suite.
 *   No specific tests validating pulse timing accuracy against PRF, PRF quantization effects, or waveform fidelity after rendering.
-*   **Priority:** Medium
