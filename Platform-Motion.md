@@ -1,4 +1,4 @@
-This section describes how the movement (positional and rotational) of simulation platforms (like transmitters, receivers, and targets) is defined and simulated over time.
+Covers how the movement (positional path) and orientation (rotational path) of simulation platforms (like transmitters, receivers, targets) are defined, calculated, and potentially reflected for multipath scenarios.
 
 *   [[Positional Path (Waypoints)]]
 *   [[Positional Path (Python)]]
