@@ -1,7 +1,7 @@
-This section covers how the final simulation outputs are generated, including the aggregation of individual responses and the application of noise and quantization effects.
+Describes processes applied during the generation of simulation outputs, particularly the HDF5 IQ data. This includes aggregating simulated responses, adding noise sources, and simulating ADC effects.
 
 *   [[Response Aggregation and Rendering]]
 *   [[Parallelized Response Rendering]]
 *   [[Thermal Noise Addition (AWGN)]]
-*   [[Phase Noise Simulation (Output)]]
+*   [[Phase Noise Simulation]]
 *   [[ADC Quantization Simulation]]
