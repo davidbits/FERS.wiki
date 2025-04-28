@@ -1,4 +1,4 @@
-This section details the various ways antenna patterns and characteristics (like gain and efficiency) can be modeled in FERS.
+Details the various ways antenna patterns and properties (gain, efficiency) are modeled within FERS, ranging from simple isotropic models to file-based or Python-defined patterns.
 
 *   [[Antenna Base Class]]
 *   [[Isotropic Antenna]]
@@ -10,4 +10,4 @@ This section details the various ways antenna patterns and characteristics (like
 *   [[Generic File Antenna Pattern]]
 *   [[Python Function Antenna Pattern]]
 *   [[Antenna Efficiency Factor]]
-*   [[Antenna Noise Temperature (Not Implemented)]]
+*   [[Antenna Noise Temperature]]
