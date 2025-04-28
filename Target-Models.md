@@ -1,8 +1,8 @@
-This section describes how radar targets are represented within FERS, including their radar cross-section (RCS) characteristics and fluctuation behavior.
+Describes the models used to represent radar targets within the simulation, including their radar cross-section (RCS) characteristics, fluctuation behavior, and how clutter is currently handled.
 
 *   [[Isotropic RCS]]
 *   [[File-based RCS]]
-*   [[Constant Target Fluctuation]]
-*   [[Chi-Square Target Fluctuation]]
+*   [[Constant Fluctuation Model]]
+*   [[Chi-Square Fluctuation Model]]
 *   [[Clutter Simulation via Targets]]
-*   [[Target Polarization (Not Implemented)]]
+*   [[Target Polarization Model]]
