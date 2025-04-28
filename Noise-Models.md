@@ -1,9 +1,9 @@
-This section covers the generation and modeling of various noise types within FERS, including random number generation, thermal noise, and clock-related phase noise.
+Describes the different models for generating statistical noise within the simulation, including thermal noise (WGN), specific distributions (Gamma), and more complex colored noise models used primarily for clock phase noise simulation.
 
 *   [[RNG Initialization and Seeding]]
-*   [[WGN Sample Utility]]
-*   [[Noise Temperature Conversion Utility]]
-*   [[WGN Generator Class]]
-*   [[Gamma Noise Generator Class]]
-*   [[Multirate (1-f^alpha) Noise Generation]]
+*   [[WGN Sample (Basic)]]
+*   [[Noise Temperature Conversion]]
+*   [[WGN Generator]]
+*   [[Gamma Noise Generator]]
+*   [[Multirate (1-over-f alpha) Noise Model]]
 *   [[Clock Model Phase and Frequency Noise]]
