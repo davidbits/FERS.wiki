@@ -9,7 +9,6 @@ This wiki documents the evaluated existing functionality of the Flexible Extensi
 *   [[Platform Motion]]
 *   [[Noise Models]]
 *   [[Core Simulation Physics]]
-*   [[Multipath Model]]
 *   [[Signal Processing Utilities]]
 *   [[Output Generation Effects]]
 *   [[Multipath Model]]
