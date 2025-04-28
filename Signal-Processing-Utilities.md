@@ -1,4 +1,4 @@
-This section describes internal signal processing functions used within FERS, such as filtering for resampling, which may have performance or accuracy implications.
+Covers utility functions and classes related to basic signal processing tasks performed within FERS, such as resampling filters used during pulse loading or output generation.
 
-*   [[FIR-based Upsampling (Suboptimal)]]
-*   [[FIR-based Downsampling (Inefficient)]]
+*   [[FIR-based Upsampling]]
+*   [[FIR-based Downsampling]]
