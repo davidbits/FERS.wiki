@@ -1,23 +1,21 @@
 ## Description
-This model applies no fluctuation scaling to the target's Radar Cross Section (RCS). It is selected in the XML configuration by setting the target's `<model>` element `type` attribute to `"constant"`. This model effectively returns a scaling factor of 1.0 from its `sampleModel()` method and serves as the default behavior if no explicit `<model>` element is provided for a target.
+Implements a constant target fluctuation model where no fluctuation is applied. The model consistently returns a scaling factor of 1.0. This model is activated when the target configuration specifies `type="constant"` within the `<model>` tag, or it serves as the default behavior if no `<model>` tag is present for the target.
 
 ## Assumptions
-*   Assumes that the underlying `sampleModel()` method returning `1.0` correctly represents the absence of any fluctuation scaling applied to the target's base RCS.
+*   Assumes that the `sampleModel()` method returning `1.0` is correctly interpreted by the calling system as signifying no fluctuation scaling should be applied to the base Radar Cross Section (RCS).
 
 ## Limitations
-*   **Simplicity:** This is a trivial model that does not simulate any statistical variation in target RCS over time or aspect angle changes. It serves primarily as a placeholder or an explicit way to disable fluctuation modeling.
+*   **Simplicity/Placeholder:** This is a trivial model primarily intended as a placeholder, a default, or an explicit way to disable fluctuation effects. It does not represent any real-world target fluctuation characteristics.
 
 ## Related Components
-*   `target::RcsConst` class (implements the constant fluctuation model in `target.h`)
-*   `target::RcsConst::sampleModel()` method (core logic returning 1.0)
-*   XML Target Parsing (logic within `xml_parser.cpp::parseTarget` selects this model based on `type="constant"` or lack of a `<model>` tag)
-*   [[Target Models]] (Category Page)
-*   [[XML Parsing]] (Category Page)
+*   **Parsing:** `xml_parser.cpp::parseTarget` (Handles reading the `type="constant"` attribute or lack of `<model>`).
+*   **Class Definition:** `target.h::RcsConst` (Contains the class implementing this model).
+*   **Core Logic:** `target.h::RcsConst::sampleModel` (The method that returns the constant value `1.0`).
 
 ## Validation Status
-*   **Needs Verification:** While simple, confirm it is correctly applied both when explicitly set (`type="constant"`) and when defaulted (no `<model>` tag present in the target definition).
+*   **Needs Verification:** Yes (Standard procedure, even for simple components).
 *   **Key Areas for Validation:**
-    *   Verify that the output power/amplitude matches expectations for a non-fluctuating target when this model is active (i.e., scaling factor is consistently 1.0).
-    *   Confirm it acts as the default model if the `<model>` tag is omitted in the XML target definition.
-    *   Ensure the `sampleModel()` method consistently returns exactly 1.0 during simulation runs.
-*   **Priority:** Low (Due to simplicity, but important to confirm default behavior)
+    *   Confirm `RcsConst::sampleModel()` always returns exactly `1.0`.
+    *   Verify correct parsing of `type="constant"` and the default behavior (no `<model>` tag).
+    *   Ensure the returned `1.0` integrates correctly into subsequent RCS calculations without unintended side effects.
+*   **Priority:** Low (Due to the model's simplicity and function as a default/placeholder).
