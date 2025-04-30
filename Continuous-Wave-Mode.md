@@ -1,39 +1,38 @@
 ## Description
 
-Configured in XML using `type="continuous"` within a `<transmitter>` or `<monostatic>` element. Internally, FERS simulates this mode by treating it as a single, continuous pulse whose baseband waveform characteristics are defined by the associated `RadarSignal` object. The distinction from pulsed mode primarily lies in the scheduling (one logical pulse) and the rate at which the simulation channel state is sampled during the transmission.
+This mode simulates a continuous wave (CW) radar signal. It is configured in the XML by setting the `type="continuous"` attribute within a `<transmitter>` or `<monostatic>` element. Internally, FERS simulates this by treating the CW transmission as a single, very long logical "pulse". The specific shape and characteristics of this continuous waveform (e.g., its constant amplitude and phase) are defined externally and loaded via a `RadarSignal` object, similar to how pulsed waveforms are handled.
 
 ## Assumptions
 
-*   Assumes treating the continuous wave transmission as one single, logical pulse for scheduling and processing purposes is sufficient.
-*   Assumes the external complex data loaded into the associated `Signal` object correctly represents the desired continuous wave signal (e.g., a constant complex value for a simple CW).
-*   Assumes the `RadarSignal::_length` parameter accurately reflects the desired duration of the CW transmission.
-*   Assumes the `params::cwSampleRate` parameter provides an adequate sampling rate to capture the relevant channel dynamics (target motion, rotation causing Doppler/phase changes) during the CW interval.
-*   Assumes the `RadarSignal::_carrierfreq` correctly specifies the carrier frequency.
-*   Assumes the associated `Timing` source is correctly configured.
-*   Assumes the `Signal::render` mechanism can efficiently handle potentially very long effective signal durations if `RadarSignal::_length` is large (potential performance consideration).
+*   Assumes that treating the CW signal as one continuous logical pulse within the simulation framework is sufficient for modeling its behavior.
+*   Assumes the external data loaded into the `Signal` object accurately represents the desired complex baseband CW signal (this is typically a constant complex value for basic CW).
+*   Assumes the `RadarSignal::_length` parameter correctly corresponds to the desired duration of the CW transmission interval being simulated.
+*   Assumes the `params::cwSampleRate` parameter is set to a value high enough to adequately sample the relevant changes in the simulation environment (like target movement causing Doppler shifts or phase changes) during the CW interval. This rate determines how often the channel state (`InterpPoint`) is captured.
+*   Assumes the `RadarSignal::_carrierfreq` parameter correctly represents the carrier frequency of the CW signal.
+*   Assumes the associated `Timing` source is correctly configured for the simulation.
+*   Assumes the `Signal::render` function can handle potentially very long effective signal durations (as defined by `RadarSignal::_length`) without excessive performance degradation or memory issues.
 
 ## Limitations
 
-*   **Implementation Similarity:** The core distinction from the [[Pulsed Radar Mode]] lies mainly in the scheduling (single pulse emitted at time=0) and the rate at which the channel state is sampled (`params::cwSampleRate`), rather than fundamental waveform processing differences.
-*   **Fidelity Dependence on Sampling:** The accuracy of capturing Doppler and phase evolution *during* the CW transmission depends critically on `params::cwSampleRate` (which determines the spacing of `InterpPoint` samples), not directly on the potentially higher `Signal::_rate` used for rendering the baseband waveform itself. Undersampling channel dynamics is possible if `cwSampleRate` is too low relative to the rate of change of geometry.
-*   **External Waveform Reliance:** FERS does not generate CW waveforms internally based on parameters. It relies entirely on the externally provided complex data loaded into the `Signal` object for the "CW" shape (which is often just a constant amplitude/phase value).
-*   **No Built-in CW Processing:** FERS lacks specific post-rendering processing tailored for CW radar, such as long-term integration for detection or specific CW ambiguity function analysis. Analysis requires external post-processing of the output data (e.g., HDF5).
+*   **Implementation Approach:** The primary distinction between CW and Pulsed modes within FERS is in the scheduling (CW sends one logical "pulse" at time=0) and the internal channel sampling rate (`params::cwSampleRate` is used for CW dynamics). The core waveform rendering relies on the same mechanisms as pulsed mode.
+*   **Channel Sampling Fidelity:** The accuracy of representing the evolution of Doppler shift and phase *during* the CW transmission depends critically on the `params::cwSampleRate`, which dictates the temporal resolution of the saved channel state (`InterpPoint`s). This is distinct from the `Signal::_rate` which relates to the sample rate of the loaded baseband waveform data itself.
+*   **External Waveform Dependency:** FERS does not internally generate a CW signal. It relies entirely on the user providing the appropriate complex baseband representation (usually a constant value) via an external file loaded into the `Signal` object.
+*   **Lack of CW-Specific Post-Processing:** The simulation renders the received CW signal (including Doppler, delay, phase effects) as IQ data. However, FERS does not include built-in processing steps commonly associated with CW radar post-rendering, such as long-term integration for detection or specific CW interference mitigation techniques. These must be performed externally on the output data.
 
 ## Related Components
 
 *   XML Configuration: `type="continuous"` attribute in `<transmitter>` / `<monostatic>`
-*   Classes: `Transmitter` (`_pulsed=false`), `RadarSignal`, `Signal`, `Timing`
-*   Parameters: `params::cwSampleRate`
-*   Key Concepts: `InterpPoint` generation
-*   Functions: `xml_parser::parseTransmitter`, `Transmitter::getPulseCount`, `Transmitter::setPulse`, `sim_threading::simulateTarget`, `sim_threading::addDirect`, `Signal::load`, `Signal::render`
-*   Wiki Links: [[Pulsed Radar Mode]], [[Timing]], [[Intra-Pulse and CW Sampling (InterpPoint Generation)]]
+*   Scheduling: `Transmitter` class (specifically `_pulsed` flag being false), `Transmitter::getPulseCount()`, `Transmitter::setPulse()`
+*   Internal Sampling: `sim_threading` module (e.g., `simulateTarget`, `addDirect`), `params::cwSampleRate`, `InterpPoint` class
+*   Waveform Definition/Rendering: `RadarSignal` class, `Signal` class (methods `load`, `render`), [[Pulsed Radar Mode]] (shares rendering logic)
+*   [[Timing]]
 
 ## Validation Status
 
-*   **Needs Verification:** Yes. While the basic mechanism exists, its fidelity under various conditions, especially concerning the channel sampling rate, needs verification.
+*   **Needs Verification:** The assumptions and limitations listed above require verification through targeted testing.
 *   **Key Areas for Validation:**
-    *   Accuracy of Doppler and phase representation as a function of `params::cwSampleRate` and target dynamics.
-    *   Performance and memory usage when simulating very long CW durations (`RadarSignal::_length`).
-    *   Comparison of simulated output against analytical results for simple CW scenarios (e.g., constant velocity target).
-    *   Correct waveform handling by `Signal::render` for potentially long signals.
+    *   Confirm that Doppler shifts and phase evolution over the CW duration are accurately captured and depend correctly on `params::cwSampleRate`.
+    *   Assess performance and memory usage when simulating very long CW durations (`RadarSignal::_length`).
+    *   Verify that loading a simple constant complex value as the external waveform results in the expected rendered output (subject to channel effects).
+    *   Compare results of a short CW simulation to a single pulse simulation using the same waveform data for consistency checks.
 *   **Priority:** Medium
