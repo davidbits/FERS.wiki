@@ -1,29 +1,35 @@
 ## Description
-Models target RCS fluctuations according to Swerling I/II (k=1) or III/IV (k=2) statistical models. This model provides a scaling factor that is applied multiplicatively to the target's base RCS on a per-sample or per-pulse basis (depending on usage context). It is configured in the XML target definition using `model type="chisquare"` or `type="gamma"`, requiring a `<k>` parameter (the shape parameter for the underlying Gamma distribution).
+
+This model simulates fluctuations in a target's Radar Cross Section (RCS) based on a Chi-Square statistical distribution. It is typically configured via the `<model>` element within a `<target>` definition in the XML scenario file, using either `type="chisquare"` or `type="gamma"`.
+
+A required child element `<k>` specifies the shape parameter for the underlying statistical distribution. This mechanism is often used in radar simulation to represent different target fluctuation characteristics, such as Swerling I/II (typically associated with k=1) or Swerling III/IV (typically associated with k=2). The model generates a random scaling factor based on this distribution, which is then applied (likely multiplicatively) to the target's base RCS value during the simulation calculations.
 
 ## Assumptions
-*   Assumes `noise::GammaGenerator(k)` correctly implements a Gamma distribution whose output, when scaled appropriately, represents the desired Chi-Square distribution with 2k degrees of freedom (relevant for power fluctuation).
-*   Assumes the `k` parameter provided in the XML corresponds directly to the desired Swerling model parameters (specifically, k=1 for Swerling I/II amplitude distribution, k=2 for Swerling III/IV amplitude distribution).
-*   Assumes the underlying standard library random number generation (`std::mt19937`, `std::gamma_distribution`) used by `noise::GammaGenerator` is statistically adequate for the simulation requirements.
+
+*   Assumes the internal `noise::GammaGenerator(k)` class correctly implements a Gamma distribution. Statistically, a Gamma distribution with shape parameter `k` and a scale parameter of 1/2 is equivalent to a Chi-Square distribution with `2k` degrees of freedom divided by 2. It's assumed the scaling/normalization is handled correctly to produce the desired RCS multiplier distribution.
+*   Assumes the `<k>` parameter provided by the user corresponds directly to the intended fluctuation model's parameters (e.g., user understands k=1 is typically used for Swerling I/II types, k=2 for Swerling III/IV types).
+*   Assumes the underlying pseudo-random number generator used by `noise::GammaGenerator` (`std::mt19937`) provides statistically adequate random numbers for the simulation's needs.
 
 ## Limitations
-*   **Supported Distributions:** Only directly supports fluctuation models whose amplitude distributions can be derived from Gamma distributions with integer or half-integer shape parameters (`k`).
-*   **Swerling Model Ambiguity:** Does not explicitly differentiate between Swerling I vs II or III vs IV within the model implementation. These pairs differ in their pulse-to-pulse correlation characteristics (fast vs. slow fluctuation), which are not modeled here; this implementation only models the instantaneous amplitude (or power) probability distribution function (PDF). The temporal correlation aspect is absent.
-*   **Implementation Dependency:** The accuracy and statistical properties of the generated fluctuations rely entirely on the correctness of the `noise::GammaGenerator` implementation and the underlying `std::gamma_distribution` provided by the C++ standard library.
+
+*   **Distribution Shape Parameter:** The flexibility of the model is constrained by the `k` parameter of the underlying `noise::GammaGenerator`. This typically supports shapes corresponding to integer or half-integer degrees of freedom in the related Chi-Square distribution.
+*   **No Time Correlation:** This model only captures the amplitude distribution (Probability Density Function) of the RCS fluctuation at independent points in time or look angles. It does **not** model any time correlation or frequency correlation effects. Each call to `sampleModel()` generates an independent random sample from the distribution. (This means it doesn't intrinsically differentiate between Swerling I vs II or III vs IV based on their correlation properties).
+*   **Implementation Dependency:** The accuracy and correctness of the simulated fluctuation relies entirely on the accurate implementation and statistical properties of the `noise::GammaGenerator` class.
 
 ## Related Components
-*   `Target` class and its configuration via XML.
-*   `RcsChiSquare` class (inherits from `RcsModel`, likely defined in `target.h`).
-*   `RcsChiSquare::sampleModel()` method (implements the sampling logic).
-*   `noise::GammaGenerator` class (provides the underlying random samples).
-*   [[Target Models]] (Category Page)
-*   [[RNG Initialization and Seeding]] (Relies on the global RNG)
-*   [[XML Parsing]] (Specifically how target models are parsed)
+
+*   **XML Configuration:** `<target><model type="chisquare"><k>VALUE</k></model>` (or `type="gamma"`)
+*   **Parsing Logic:** `` `xml_parser.cpp::parseTarget` `` (Reads the `type` attribute and `<k>` element)
+*   **Core C++ Class:** `` `target.h::RcsChiSquare` ``
+*   **Runtime Logic:** `` `target.h::RcsChiSquare::sampleModel()` `` method (likely calls `_gen->getSample()`)
+*   **Statistical Engine:** `` `noise.h::GammaGenerator` `` class (Provides the random samples)
 
 ## Validation Status
-*   **Needs Verification:** The statistical output of this model has not been explicitly validated against theoretical distributions.
+
+*   **Needs Verification:** The statistical output of this model requires verification.
 *   **Key Areas for Validation:**
-    *   Verify that the output samples generated by `RcsChiSquare::sampleModel()` follow the expected probability distribution function (PDF) for the specified `k` value (corresponding to Swerling I/II or III/IV power distributions).
-    *   Test the behavior with valid `k` values (e.g., 1, 2) and potentially invalid inputs.
-    *   Confirm the scaling/normalization applied (if any) correctly maps the Gamma generator output to the intended RCS scaling factor.
-*   **Priority:** Medium (Important for realistic target representation, but core physics might be higher priority unless fluctuation studies are a primary goal).
+    *   Verify the statistical distribution of the output scaling factors generated by `RcsChiSquare::sampleModel()` for different configured `k` values (e.g., using histograms, calculating moments like mean/variance, and comparing against the theoretical Gamma or Chi-Square distribution).
+    *   Confirm that the mean of the generated fluctuation multiplier is appropriate (often expected to be normalized to 1).
+    *   Check the behavior when invalid or unsupported `k` values are provided in the configuration.
+    *   Verify the statistical independence of successive samples generated by repeated calls.
+*   **Priority:** Medium (Higher if accurate statistical target modeling is critical for planned use cases)
