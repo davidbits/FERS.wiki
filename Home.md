@@ -1,43 +1,25 @@
-# FERS Functionality Evaluation
+# Welcome to the FERS Wiki
 
-This wiki documents the evaluated existing functionality of the Flexible Extensible Radar Simulator (FERS) as of 28 Apr 2025.
+This wiki serves as the central documentation hub for the Flexible Extensible Radar Simulator (FERS), a C++-based tool developed by the Radar Research and Signal Group (RRSG).
 
-This evaluation covers the capabilities present after the C++20/23 modernization effort and serves as the baseline for further development focusing on usability, validation, and feature extension.
+FERS is currently undergoing significant enhancement as part of an MSc project focusing on modernization, validation, usability (via a new UI), and feature extension (e.g., FMCW simulation).
 
----
+## Key Sections
 
-## Core Simulation Models & Physics
-*(Details the models representing physical radar components, targets, environment, noise, and fundamental interactions)*
+Navigate the wiki using the sidebar to the right, or use these primary entry points:
 
-*   [[Radar Modes]] - *How the radar operates (Pulsed, CW)*
-*   [[Target Models]] - *Radar Cross Section (RCS), fluctuation, clutter representation*
-*   [[Antenna Models]] - *Gain patterns, efficiency, mathematical/file-based models*
-*   [[Platform Motion]] - *Positional and rotational movement definition*
-*   [[Multipath Model]] - *Signal reflection modeling*
-*   [[Core Simulation Physics]] - *Fundamental propagation and interaction equations*
-*   [[Noise Models]] - *Statistical noise generation (WGN, Gamma, 1/f)*
-*   [[Timing]] - *Clock modeling, phase noise, offsets, synchronization*
-*   [[Pulse Handling]] - *Waveform definition, loading, and internal representation*
+*   [[Introduction and Goals]]: Learn more about the FERS project and the current MSc research objectives. *(Placeholder)*
+*   [[Development Roadmap]]: Overview of planned features and improvements. *(Placeholder)*
+*   [[Installation Guide]]: Instructions on how to build and install FERS. *(Placeholder)*
+*   [[User Guide]]: How to configure and run simulations using FERS. *(Placeholder)*
+*   [[Functionality Overview]]: A detailed evaluation of all existing features, including their implementation details, assumptions, and limitations. This forms the baseline for ongoing development.
 
----
+## About the Functionality Evaluation
 
-## Simulation Engine & Architecture
-*(Describes the software structure, execution flow, and internal management)*
+A major part of the current work involves understanding the baseline system before extending it. The [[Functionality Overview]] page provides an entry point to a comprehensive breakdown of FERS's capabilities as of [DATE]. This section covers:
 
-*   [[Simulation Logic]] - *Specific execution pathways for different interactions*
-*   [[Object Model]] - *Core C++ class hierarchy (Radar, Platform, etc.)*
-*   [[World Model]] - *Management of simulation entities and shared resources*
-*   [[Concurrency]] - *Multi-threading implementation for performance*
+*   Identified features (Radar Modes, Target/Antenna Models, Physics, etc.)
+*   Implementation details and underlying assumptions derived from code review and testing.
+*   Known limitations and potential areas for future improvement or validation.
 
----
-
-## Input, Output & External Interfaces
-*(Covers configuration input, data output formats/processing, and integration points)*
-
-*   [[XML Parsing]] - *Reading and interpreting the simulation configuration files*
-*   [[Signal Processing Utilities]] - *Internal tools like up/downsampling filters*
-*   [[Output Generation Effects]] - *Processing applied during output (Noise, ADC)*
-*   [[Python Integration]] - *Using Python for motion/antenna definitions*
-*   [[KML Visualizer]] - *Standalone tool for geographic scenario visualization*
-
----
+You can explore the detailed functionality pages using the expandable "Functionality Evaluation" section in the **sidebar menu** to the right.
