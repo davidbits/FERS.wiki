@@ -20,7 +20,7 @@ A fixed-size thread pool (`pool::ThreadPool`) is implemented to manage a collect
 
 *   Source Files: `thread_pool.h`, `thread_pool.cpp`
 *   Uses standard library components: `std::thread`, `std::mutex`, `std::condition_variable`, `std::queue`, `std::function`.
-*   Utilized by: [[Concurrency Model]] features like [[Parallel Simulation (Pairs)]] and [[Parallel Window Rendering (HDF5)]].
+*   Utilized by: [[Concurrency]] features like [[Parallel Simulation (Pairs)]] and [[Parallel Window Rendering (HDF5)]].
 
 ## Validation Status
 
