@@ -2,7 +2,6 @@ Describes the different models for generating statistical noise within the simul
 
 *   [[RNG Initialization and Seeding]]
 *   [[WGN Sample (Basic)]]
-*   [[Noise Temperature Conversion]]
 *   [[WGN Generator]]
 *   [[Gamma Noise Generator]]
 *   [[Multirate (1-over-f alpha) Noise Model]]
