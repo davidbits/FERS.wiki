@@ -34,7 +34,7 @@ Essentially, FERS acts as a channel simulator for the externally defined FMCW wa
 *   [[Pulse Handling]] (waveform loading mechanisms)
 *   `Transmitter` / `Receiver` classes (configuration)
 *   [[Core Simulation Physics]] (`sim_threading.cpp::solveRe` / `solveReDirect` - applies channel effects)
-*   [[Output Generation]] (primary output for external processing)
+*   [[Output Generation Effects]] (primary output for external processing)
 *   `params::oversampleRatio`, `params::cwSampleRate` (affect sampling/fidelity)
 *   XML configuration (`<pulse>`, `<transmitter>`, `<receiver>`)
 
