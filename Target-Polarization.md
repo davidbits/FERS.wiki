@@ -1,19 +1,25 @@
 ## Description
-This describes the intended capability to model the polarization scattering characteristics of targets, likely using a Polarization Scattering Matrix (`PsMatrix`). Currently, although code remnants (like the `PsMatrix` class definition and related members/methods within the `Target` class) exist within the codebase, this functionality is **commented out and entirely disabled**.
+This capability refers to the modeling of how a target's scattering properties interact with the polarization of the incoming radar wave (e.g., vertical, horizontal, circular) and how the scattered wave's polarization might change.
+
+Currently, **this functionality is completely disabled in FERS.** Evidence of previous attempts or plans for this feature exists in the codebase (`PsMatrix` class, commented-out members `_psm`, `getPolarization`, `setPolarization` within the `Target` class), but it is not active or usable.
 
 ## Assumptions
 *   N/A (Functionality is not implemented).
 
 ## Limitations
-*   **Functionality Disabled:** The entire feature is non-operational. Code sections related to polarization handling in the `Target` class (e.g., `_psm` member, `getPolarization`, `setPolarization` methods) are commented out.
-*   **No Polarization Modeling:** Consequently, FERS currently cannot simulate how target scattering affects the polarization state of the radar signal (e.g., depolarization effects, cross-polar returns).
+*   **Functionality Missing:** The simulator cannot model any effects related to radar wave polarization interacting with targets. This includes:
+    *   Targets altering the polarization of the reflected wave.
+    *   Differences in received signal strength based on matching (or mismatching) antenna and target polarization characteristics.
+    *   Simulation of polarimetric radar systems.
 
 ## Related Components
-*   `Target` class (`target.h`) - Contains commented-out members and methods previously intended for polarization.
-*   `PsMatrix` class (Definition likely exists, e.g., `psmatrix.h`) - Represents the Polarization Scattering Matrix structure (code exists but is currently unused).
-*   [[Target Models]] - Category page.
+*   `target.h`: Contains commented-out code related to polarization (`_psm` member, `getPolarization`/`setPolarization` methods within the `Target` class).
+*   `PsMatrix` class (likely defined but unused or commented out).
 
 ## Validation Status
-*   **Needs Verification:** Confirmation that the feature remains disabled and the relevant code sections are still commented out in the current codebase.
-*   **Key Areas for Validation:** N/A (Feature is not implemented, therefore no validation applies).
-*   **Priority:** N/A (Feature is not implemented).
+*   **Needs Verification:** N/A (Functionality needs implementation first, not verification).
+*   **Key Areas for Validation:** If implemented in the future, validation would need to cover:
+    *   Correct application of polarization scattering matrices (e.g., Sinclair matrix).
+    *   Interaction with antenna polarization models (if implemented).
+    *   Consistency with theoretical polarimetric radar principles.
+*   **Priority:** Low (As the feature is currently non-existent). Priority would change if implementation becomes a project goal.
