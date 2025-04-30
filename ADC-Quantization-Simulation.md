@@ -23,7 +23,7 @@ This process simulates the effects of an Analog-to-Digital Converter (ADC) on th
 *   Code: `receiver_export.cpp` (specifically functions `quantizeWindow` and `adcSimulate`)
 *   Caller: `receiver_export.cpp::exportReceiverBinary`
 *   Parameter: `params::adcBits()` (global simulation setting)
-*   Output: Affects the complex IQ data exported to [[HDF5 Output Generation|HDF5 files]].
+*   Output: Affects the complex IQ data exported to [[HDF5 Output Generation]].
 
 ## Validation Status
 *   **Needs Verification:** The implementation requires specific testing to confirm its behavior matches the intended ideal model.
