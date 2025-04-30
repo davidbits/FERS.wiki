@@ -4,12 +4,22 @@
 
 ---
 
+## Project Info
+*   [[Introduction and Goals]]
+*   [[Installation Guide]]
+*   [[User Guide]]
+*   [[Development Roadmap]]
+
+---
+
+## Functionality Evaluation
+
 <details>
 <summary>
-FERS Functionality
+Expand Evaluation Sections
 </summary>
 
-[[Functionality Overview]]
+*   [[Functionality Overview]] <!-- Main page for this section -->
 
 **Core Simulation Models & Physics**
 *   [[Radar Modes]]
@@ -25,7 +35,6 @@ FERS Functionality
 ---
 
 **Simulation Engine & Architecture**
-
 *   [[Simulation Logic]]
 *   [[Object Model]]
 *   [[World Model]]
@@ -34,7 +43,6 @@ FERS Functionality
 ---
 
 **Input, Output & External Interfaces**
-
 *   [[XML Parsing]]
 *   [[Signal Processing Utilities]]
 *   [[Output Generation Effects]]
