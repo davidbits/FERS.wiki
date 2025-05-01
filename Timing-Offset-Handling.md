@@ -17,7 +17,7 @@ This capability handles the configuration and application of static offsets to t
     *   `Timing::initializeModel`: The function where the offset determination logic is invoked during setup.
     *   `ClockModelGenerator`: The class that likely consumes the determined offset values as part of its noise generation process (details within [[Core Timing and Noise Generation]]).
 *   **Wiki Pages:**
-    *   [[Timing and Clock Models]]
+    *   [[Timing]]
     *   [[Timing Configuration (XML)]]
     *   [[Core Timing and Noise Generation]]
     *   [[Noise Models]]
