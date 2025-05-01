@@ -29,7 +29,7 @@ This mode simulates a radar system that transmits distinct pulses at regular int
 *   `signal::upsample` function (Internal upsampling utility)
 *   `interp::InterpFilter` class (Used during rendering)
 *   `sim_threading::simulatePair` (Where pulse transmission/reception cycle is initiated)
-*   [[Timing and Clock Models]] (Provides clock reference)
+*   [[Timing]] (Provides clock reference)
 *   [[Pulse Handling]] (Overall pulse definition and loading)
 *   [[Core Simulation Physics]] (Where propagation effects like delay, Doppler, and attenuation are calculated)
 
