@@ -35,7 +35,7 @@ This phase error is then applied multiplicatively to the complex IQ signal sampl
     *   `export::generatePhaseNoise()` (calls `getNextSample`)
     *   `export::addPhaseNoiseToWindow()` (applies noise via `std::polar`)
 *   **Related Wiki Pages:**
-    *   [[Timing and Clock Models]]
+    *   [[Timing]]
     *   [[Timing Configuration (XML)]]
     *   [[Multirate (1-over-f alpha) Noise Model]]
     *   [[Phase Noise Simulation]]
