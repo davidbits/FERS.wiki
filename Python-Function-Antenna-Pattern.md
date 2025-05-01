@@ -30,7 +30,6 @@ It is configured within the antenna definition in the FERS XML scenario file usi
 *   **C++ Classes:**
     *   `antenna_factory::PythonAntenna`: The C++ antenna model implementation that uses this mechanism.
     *   `python::PythonAntennaMod`: The C++ class responsible for managing the interaction with the Python function (loading, calling, data conversion).
-*   **Configuration:** [[XML Antenna Loading]] (Antenna definition within the simulation XML file, requiring `<pattern>python</pattern>`, `<module>`, `<function>` elements).
 *   **Dependencies:** [[Python Interpreter Management]] (Handles overall Python environment setup and initialization).
 
 ## Validation Status
