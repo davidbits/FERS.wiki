@@ -21,7 +21,6 @@ This process takes all the individual simulated signal responses (e.g., echoes f
 *   [[Phase Noise Simulation]] (Typically added after or before this stage)
 *   [[ADC Quantization Simulation]] (Typically applied after this stage)
 *   The HDF5 export process (where this aggregation commonly occurs within `renderWindow`)
-*   [[Parallelized Response Rendering]] (This process might be parallelized for performance)
 
 ## Validation Status
 
