@@ -21,7 +21,7 @@ This feature within the standalone KML visualizer tool (`ferskml`) translates th
 *   Standalone `ferskml` tool executable.
 *   FERS XML Scenario file format (specifically `<platform>`, `<positionwaypoint>`, `<motionpath>` elements).
 *   [[KML Standalone XML Parsing]] (Wiki page detailing the XML parsing within the KML tool).
-*   [[Platform Motion Models]] (Wiki category page for the FERS components defining the motion being visualized).
+*   [[Platform Motion]] (Wiki category page for the FERS components defining the motion being visualized).
 
 ## Validation Status
 
