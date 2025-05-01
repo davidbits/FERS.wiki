@@ -21,7 +21,7 @@ Generates a reflected geometric path for a platform based on its original path d
 *   `Path::reflectPath` method (logic for reflecting positional paths defined by waypoints)
 *   `RotationPath::reflectPath` method (logic for reflecting rotational paths)
 *   `MultipathSurface::reflectPoint` method (core geometric point/vector reflection using a matrix)
-*   [[Platform Motion Models]] (overall context for path definitions)
+*   [[Platform Motion]] (overall context for path definitions)
 *   [[Multipath Model]] (specifically [[Multipath Image Object Generation]], which uses this reflected path)
 *   [[Simulation Logic]] (specifically [[Simulation of Reflected Paths via Duals]] and [[Reflection Factor Application]])
 *   `World::processMultipath` (typically where the reflection process is initiated during setup)
