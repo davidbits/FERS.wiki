@@ -17,7 +17,6 @@ Provides a mathematical model approximating antenna gain using a Gaussian functi
 *   [[Antenna Base Class]] (Inherits from this base)
 *   `antenna_factory.h::Gaussian` (Class definition)
 *   `antenna_factory.cpp::Gaussian::getGain` (Gain calculation logic)
-*   [[XML Antenna Loading]] (How it's configured)
 *   `<azscale>`, `<elscale>` XML elements (Configuration parameters)
 *   `<efficiency>` XML element (Related property, potential issue)
 
