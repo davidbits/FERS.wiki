@@ -16,7 +16,6 @@ This model represents an idealized isotropic antenna, which radiates and receive
 *   [[Antenna Efficiency Factor]] (provides the gain value)
 *   XML `<antenna>` element with `pattern="isotropic"` attribute
 *   `Radar`, `Transmitter`, `Receiver` classes (which utilize antenna objects)
-*   [[XML Antenna Loading]] (Assuming you create a section for general antenna parsing)
 
 ## Validation Status
 *   **Needs Verification:** Verify that the `getGain` method consistently returns the value stored in the antenna's efficiency factor, regardless of the input direction vector.
