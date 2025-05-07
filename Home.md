@@ -13,6 +13,7 @@ Navigate the wiki using the sidebar to the right, or use these primary entry poi
 *   [[Installation Guide]]: Instructions on how to build and install FERS. *(Placeholder)*
 *   [[User Guide]]: How to configure and run simulations using FERS. *(Placeholder)*
 *   [[Functionality Overview]]: A detailed evaluation of all existing features, including their implementation details, assumptions, and limitations. This forms the baseline for ongoing development.
+*   [[FERS Data Flow]]: A detailed series of flow charts illustrating the workflow of FERS.
 
 ## About the Functionality Evaluation
 
