@@ -1,3 +1,5 @@
+NEEDS REWRITE - INACCURATE
+
 ## Description
 A placeholder virtual function `getNoiseTemperature()` exists within the base `Antenna` class. However, the base implementation simply returns 0 and contains a "TODO" comment, indicating that the functionality is not currently implemented. No derived antenna models override this to provide a meaningful implementation.
 
@@ -5,8 +7,8 @@ A placeholder virtual function `getNoiseTemperature()` exists within the base `A
 *   N/A (This feature is not implemented).
 
 ## Limitations
-*   **Functionality Missing:** The core limitation is that the capability to model antenna noise temperature based on antenna characteristics (e.g., pattern, efficiency, physical temperature) or pointing direction (e.g., sky noise, ground noise) is completely absent from the simulation.
-*   **Impact:** FERS cannot simulate the contribution of the antenna itself to the overall system noise temperature. The receiver noise temperature calculation (`Receiver::getNoiseTemperature`) relies on the antenna's contribution, which is currently always zero.
+*   **Functionality Missing:** The core limitation is that the capability to model antenna noise temperature pointing direction is completely absent from the simulation.
+*   **Impact:** FERS cannot simulate the contribution of direction of the antenna itself to the overall system noise temperature. The receiver noise temperature calculation (`Receiver::getNoiseTemperature`) relies on the antenna's contribution, which is currently always zero.
 
 ## Related Components
 *   `Antenna` base class (specifically `Antenna::getNoiseTemperature()`)
