@@ -23,5 +23,6 @@ TODO
 
 * **Main File(s)/Class(es):**
   * [xml_parser.cpp](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/serial/xml_parser.cpp)
+  * [parameters.h](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/core/parameters.h)
 * **Key Function(s):**
   * [void parseParameters(const XmlElement& parameters)](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/serial/xml_parser.cpp#L116)
