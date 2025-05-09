@@ -4,7 +4,7 @@ Welcome to the FERS (Flexible Extensible Radar Simulator) simulation workflow do
 
 For a comprehensive understanding of the FERS simulation process, it's recommended to follow the flowcharts in the order they typically execute:
 
-1.  **[[FERS Main Simulation Workflow | Main Simulation Workflow (High-Level)]]**: This is the best starting point. It provides a bird's-eye view of the entire simulation pipeline, from initialization to output generation, and links to more detailed sub-processes.
+1.  **[[FERS Main Simulation Workflow | main]]**: This is the best starting point. It provides a bird's-eye view of the entire simulation pipeline, from initialization to output generation, and links to more detailed sub-processes.
 2.  After reviewing the Main Workflow, you can dive into specific stages that interest you or follow the logical progression.
 
 If you are interested in a specific aspect, you can jump directly to the relevant flowchart below.
