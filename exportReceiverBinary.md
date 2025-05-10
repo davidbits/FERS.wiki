@@ -34,3 +34,5 @@ TODO
   * [response.cpp](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/serial/response.cpp)
   * [hdf5_handler.h](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/serial/hdf5_handler.h)
   * [hdf5_handler.cpp](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/serial/hdf5_handler.cpp)
+  * [dsp_filters.h](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/signal/dsp_filters.h)
+  * [dsp_filters.cpp](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/signal/dsp_filters.cpp)
