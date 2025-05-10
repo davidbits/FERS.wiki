@@ -16,6 +16,7 @@ TODO
 
 **Parent Process(es):**
 * [[ClockModelGenerator-Constructor]]
+* [[timing-reset]]
 
 **Subroutines Called:**
 * [[FAlphaBranch-refill]]
