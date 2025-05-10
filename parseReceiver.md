@@ -26,3 +26,11 @@ TODO
 
 * **Main File(s)/Class(es):**
   * [xml_parser.cpp](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/serial/xml_parser.cpp)
+  * [world.cpp](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/core/world.cpp)
+  * [receiver.h](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/radar/receiver.h)
+  * [receiver.cpp](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/radar/receiver.cpp)
+  * [radar_obj.h](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/radar/radar_obj.h)
+  * [radar_obj.cpp](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/radar/radar_obj.cpp)
+  * [platform.h](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/radar/platform.h)
+  * [platform.cpp](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/radar/platform.cpp)
+  * [object.h](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/radar/object.h)
