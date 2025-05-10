@@ -25,9 +25,3 @@ TODO
   * [xml_parser.cpp](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/serial/xml_parser.cpp)
   * [pulse_factory.h](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/serial/pulse_factory.h)
   * [pulse_factory.cpp](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/serial/pulse_factory.cpp)
-* **Key Function(s):**
-  * [parsePulse(...)](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/serial/xml_parser.cpp#L164)
-  * [loadPulseFromFile(...)](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/serial/pulse_factory.cpp#L108)
-  * [readPulseData(...)](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/serial/hdf5_handler.cpp#L31)
-  * [Signal::load(...)](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/signal/radar_signal.cpp#L60)
-  * [upsample(...)](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/signal/dsp_filters.cpp#L65)
