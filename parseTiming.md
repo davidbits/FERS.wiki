@@ -25,5 +25,3 @@ TODO
   * [xml_parser.cpp](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/serial/xml_parser.cpp)
   * [prototype_timing.cpp](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/timing/prototype_timing.cpp)
   * [prototype_timing.h](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/timing/prototype_timing.h)
-* **Key Function(s):**
-  * [parseTiming(...)](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/serial/xml_parser.cpp#L205)
