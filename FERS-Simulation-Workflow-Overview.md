@@ -20,8 +20,53 @@ If you are interested in a specific aspect, you can jump directly to the relevan
 
 ---
 
-## Core Simulation Flowcharts
+## Simulation Flowcharts
 
 This section outlines the primary stages of a FERS simulation.
+* **Main**
+  * [[main]]
+  * [[ThreadPool-Constructor]]
 
-...
+* **Input Handling**
+  * [[parseSimulation]]
+  * [[parseParameters]]
+  * [[parsePulse]]
+  * [[parseTiming]]
+  * [[parseAntenna]]
+  * **Platform Handling**
+    * [[parsePlatform]]
+    * [[parseReceiver]]
+    * [[parseTransmitter]]
+    * [[parseTarget]]
+    * [[parseMotionPath]]
+    * [[parseRotationPath]]
+    * **Transmitter and Receiver Timing Source Initialization**
+      * [[ClockModelGenerator-Constructor]]
+      * [[FAlphaBranch-init]]
+      * [[FAlphaBranch-refill]]
+  * [[parseMultipathSurface]]
+  * [[world-processMultipath]]
+
+* **Simulation Execution & Output Generation**
+  * [[runThreadedSim]]
+  * [[simulatePair]]
+  * **Radar Equation Calculations**
+    * [[solveRe]]
+    * [[solveReDirect]]
+  * **Receiver Response Rendering**
+    * [[receiver-render]]
+    * [[exportReceiverXml]]
+    * [[exportReceiverCsv]]
+    * [[exportReceiverBinary]]
+    * **HDF5 File Generation**
+      * [[generatePhaseNoise]]
+      * **Timing Source Handling**
+        * [[timing-reset]]
+        * [[timing-skipSamples]]
+
+      * [[renderWindow]]
+      * **Response Signal Processing**
+        * [[processResponse]]
+
+     * [[quantizeWindow]]
+      * [[addChunkToFile]]
