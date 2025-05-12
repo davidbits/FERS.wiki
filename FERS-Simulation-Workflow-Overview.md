@@ -16,7 +16,6 @@ If you are interested in a specific aspect, you can jump directly to the relevan
 *   Each link below will take you to a dedicated page with a flowchart diagram of its steps.
 *   Flowchart pages will contain links to parent processes or relevant sub-processes to help you navigate the hierarchy.
 *   Flowchart pages also contain links to the relevant code files and functions which are described by the flowchart on the page.
-*   Use the "Where to Start" section as a guide for a sequential understanding.
 
 ---
 
