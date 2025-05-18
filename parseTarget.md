@@ -1,10 +1,4 @@
-## 1. Overview
-
-TODO
-
----
-
-## 2. Flowchart Diagram
+## Flowchart Diagram
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/cff6d5e5-75c0-40fc-83f5-624fedc3d385">
@@ -12,14 +6,14 @@ TODO
 
 ---
 
-## 4. Related Flowcharts
+## Related Flowcharts
 
 **Parent Process(es):**
 * [[parsePlatform]]
 
 ---
 
-## 5. Key Code References
+## Key Code References
 
 * **Main File(s)/Class(es):**
   * [xml_parser.cpp](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/serial/xml_parser.cpp)
