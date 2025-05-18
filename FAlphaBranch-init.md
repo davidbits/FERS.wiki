@@ -1,10 +1,4 @@
-## 1. Overview
-
-TODO
-
----
-
-## 2. Flowchart Diagram
+## Flowchart Diagram
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/dbc90e81-2a88-4fe5-9068-d1cc0c97a0aa">
@@ -12,7 +6,7 @@ TODO
 
 ---
 
-## 4. Related Flowcharts
+## Related Flowcharts
 
 **Parent Process(es):**
 * [[ClockModelGenerator-Constructor]]
@@ -24,7 +18,7 @@ TODO
 
 ---
 
-## 5. Key Code References
+## Key Code References
 
 * **Main File(s)/Class(es):**
   * [falpha_branch.h](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/noise/falpha_branch.h)
