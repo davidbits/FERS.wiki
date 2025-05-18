@@ -1,4 +1,4 @@
-## 1. Flowchart Diagram
+## Flowchart Diagram
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/f58655c1-ddef-40bb-892d-91442935f4d2">
@@ -6,7 +6,7 @@
 
 ---
 
-## 2. Related Flowcharts
+## Related Flowcharts
 
 **Subroutines Called:**
 *   [[parseSimulation]]
@@ -15,7 +15,7 @@
 
 ---
 
-## 3. Key Code References
+## Key Code References
 
 *   **Main File(s)/Class(es):**
     *  [main.cpp](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/main.cpp)
