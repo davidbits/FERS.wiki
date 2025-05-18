@@ -1,10 +1,4 @@
-## 1. Overview
-
-TODO
-
----
-
-## 2. Flowchart Diagram
+## Flowchart Diagram
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ac00b094-afad-4d6a-9947-f98c24f3e34e">
@@ -12,7 +6,7 @@ TODO
 
 ---
 
-## 4. Related Flowcharts
+## Related Flowcharts
 
 **Parent Process(es):**
 * [[runThreadedSim]]
@@ -23,7 +17,7 @@ TODO
 
 ---
 
-## 5. Key Code References
+## Key Code References
 
 * **Main File(s)/Class(es):**
   * [sim_threading.cpp](https://github.com/the-user-created/FERS/blob/c53181b783a5b735bcb0236bf754c448a35bc7b9/src/core/sim_threading.cpp)
