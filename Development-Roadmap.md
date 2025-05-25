@@ -1,4 +1,4 @@
-## 2. Development Roadmap
+## Development Roadmap
 
 **(Overview of planned features and improvements)**
 
