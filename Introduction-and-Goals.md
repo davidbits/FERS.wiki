@@ -1,4 +1,4 @@
-## 1. Introduction and Goals
+## Introduction and Goals
 
 **(Learn more about the FERS project and the current MSc research objectives)**
 
