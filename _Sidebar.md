@@ -8,7 +8,6 @@
 *   [[Introduction and Goals]]
 *   [[Development Roadmap]]
 *   [[Installation Guide]]
-*   [[User Guide]]
 *   [[FERS Simulation Workflow Overview]]
 
 ---
