@@ -10,4 +10,3 @@ Details the various ways antenna patterns and properties (gain, efficiency) are 
 *   [[Generic File Antenna Pattern]]
 *   [[Python Function Antenna Pattern]]
 *   [[Antenna Efficiency Factor]]
-*   [[Antenna Noise Temperature]]
