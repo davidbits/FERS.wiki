@@ -1,4 +1,4 @@
-This section of the wiki documents the evaluated existing functionality of the Flexible Extensible Radar Simulator (FERS) as of [DATE].
+This section of the wiki documents the evaluated existing functionality of the Flexible Extensible Radar Simulator (FERS) as of May 25th, 2025.
 
 This evaluation covers the capabilities present after the C++20/23 modernization effort and serves as the baseline for further development focusing on usability, validation, and feature extension.
 
