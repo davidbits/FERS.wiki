@@ -12,14 +12,12 @@
 
 ---
 
-## Functionality Evaluation
+## [[Functionality Overview]]
 
 <details>
 <summary>
 Expand Evaluation Sections
 </summary>
-
-*   [[Functionality Overview]] <!-- Main page for this section -->
 
 **Core Simulation Models & Physics**
 *   [[Radar Modes]]
