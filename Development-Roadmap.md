@@ -51,6 +51,7 @@ This phase focuses on the primary deliverables for the MSc research, tackling hi
 This phase focuses on improving the internal quality and robustness of FERS, addressing known limitations. Some items may overlap with or continue from Phase 1.
 
 *   **Codebase & Performance Improvements:**
+    *   **Verify the equations and values in solveRE and solveReDirect**
     *   **[High Priority] Noise Model Refinement:**
         *   Address severe limitations in the 1/f^alpha noise model:
             *   Expand supported alpha values beyond the current hardcoded set.
