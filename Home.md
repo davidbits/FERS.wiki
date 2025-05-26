@@ -22,4 +22,4 @@ A major part of the current work involves understanding the baseline system befo
 *   Implementation details and underlying assumptions derived from code review and testing.
 *   Known limitations and potential areas for future improvement or validation.
 
-You can explore the detailed functionality pages using the expandable "Functionality Evaluation" section in the **sidebar menu** to the right.
+You can explore the detailed functionality pages using the expandable Functionality Overview sections in the sidebar menu to the right.
