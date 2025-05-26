@@ -52,6 +52,8 @@ This phase focuses on improving the internal quality and robustness of FERS, add
 
 *   **Codebase & Performance Improvements:**
     *   **Verify the equations and values in solveRE and solveReDirect**
+    *   **Investigate Pink Noise Model:**
+        *   Relevant code is in the `ClockModelGenerator` and `FAlphaBranch` classes.
     *   **[High Priority] Noise Model Refinement:**
         *   Address severe limitations in the 1/f^alpha noise model:
             *   Expand supported alpha values beyond the current hardcoded set.
