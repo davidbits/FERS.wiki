@@ -17,7 +17,7 @@ This phase focuses on the primary deliverables for the MSc research, tackling hi
 
 *   **Usability & Accessibility:**
     *   **[High Priority] 3D World Builder Interface:**
-        *   Develop a GUI for visually creating and editing simulation scenarios (platforms, targets, environments).
+        *   Develop a GUI for visually creating and editing simulation scenarios (platforms, targets, motion).
         *   Investigate Godot game engine or a custom web-based solution.
         *   Allow export of scenarios to FERS XML format.
     *   **[High Priority] Simulation Replay & Animation:**
