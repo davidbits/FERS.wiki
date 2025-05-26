@@ -31,7 +31,7 @@ The key objectives for this MSc research include:
 
 1.  **Comprehensive Evaluation and Validation:**
     *   Conduct a thorough review of all existing FERS functionality, including its behavior in edge-case scenarios.
-    *   Develop and expand robust unit, integration, and scenario-based test cases to rigorously validate the simulator's outputs against theoretical predictions and, where possible, real-world data (especially for new features like FMCW).
+    *   Develop and expand robust unit and scenario-based test cases to rigorously validate the simulator's outputs against theoretical predictions and, where possible, real-world data (especially for new features like FMCW).
     *   Identify and address known limitations and bugs within the existing codebase (see Development Roadmap for specifics).
 
 2.  **Enhanced Usability and Accessibility:**
