@@ -24,7 +24,7 @@ This phase focuses on the primary deliverables for the MSc research, tackling hi
         *   Develop a tool to visualize simulation dynamics post-run (target trajectories, platform movements, basic signal interactions).
         *   Include playback controls (play, pause, rewind, step).
     *   **[Medium Priority] In-Software Asset Creation (UI-driven):**
-        *   Interface for defining simple signal waveforms (e.g., LFM chirps for FMCW).
+        *   Interface for defining simple signal waveforms (e.g., pulses).
         *   Interface for defining basic target RCS (e.g., isotropic, simple Swerling).
         *   Interface for defining basic antenna patterns (e.g., isotropic, Gaussian).
     *   **[Medium Priority] KML Visualizer Integration:**
