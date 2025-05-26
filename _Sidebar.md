@@ -1,10 +1,4 @@
-# Navigation
-
-*   [[Home]]
-
----
-
-## Project Info
+## [[Home]]
 *   [[Introduction and Goals]]
 *   [[Development Roadmap]]
 *   [[Installation Guide]]
@@ -16,10 +10,9 @@
 
 <details>
 <summary>
-Expand Evaluation Sections
+Core Simulation Models & Physics
 </summary>
 
-**Core Simulation Models & Physics**
 *   [[Radar Modes]]
 *   [[Target Models]]
 *   [[Antenna Models]]
@@ -30,17 +23,29 @@ Expand Evaluation Sections
 *   [[Timing]]
 *   [[Pulse Handling]]
 
+</details>
+
 ---
 
-**Simulation Engine & Architecture**
+<details>
+<summary>
+Simulation Engine & Architecture
+</summary>
+
 *   [[Simulation Logic]]
 *   [[Object Model]]
 *   [[World Model]]
 *   [[Concurrency]]
 
+</details>
+
 ---
 
-**Input, Output & External Interfaces**
+<details>
+<summary>
+Input, Output & External Interfaces
+</summary>
+
 *   [[XML Parsing]]
 *   [[Signal Processing Utilities]]
 *   [[Output Generation Effects]]
