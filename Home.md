@@ -2,7 +2,7 @@
 
 This wiki serves as the central documentation hub for the Flexible Extensible Radar Simulator (FERS), a C++-based tool developed by the Radar Research and Signal Group (RRSG).
 
-FERS is currently undergoing significant enhancement as part of an MSc project focusing on modernization, validation, usability (via a new UI), and feature extension (e.g., FMCW simulation).
+FERS is currently undergoing significant enhancement as part of an MSc project focusing on modernization, validation, usability (via a new [UI](https://github.com/the-user-created/FERS_UI)), and feature extension (e.g., FMCW simulation).
 
 ## Key Sections
 
