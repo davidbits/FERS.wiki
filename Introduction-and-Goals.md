@@ -1,4 +1,4 @@
-## Introduction and Goals
+## Introduction and Goals (Updated August 2025)
 
 **(Learn more about the FERS project and the current MSc research objectives)**
 
@@ -20,33 +20,31 @@ These enhancements have laid a solid foundation for future development and expan
 *   **System Versatility:** Support for Monostatic and Multistatic radar configurations.
 *   **Radar Modes:** Simulation of Continuous Wave (CW) and Pulsed radar systems. (FMCW is a current development priority).
 *   **Propagation Effects:** Modeling of multipath propagation effects (currently limited to a single flat surface).
-*   **Data Export:** Comprehensive output options including CSV, XML, and HDF5 formats for analysis.
+*   **Data Export:** Comprehensive output options including CSV, KML, and HDF5 formats for analysis.
 *   **Modern Architecture:** Leverages smart pointers for enhanced memory management and a global thread pool for efficient multithreading.
 
 ### MSc Research Objectives: Advancing FERS for Broader Impact
 
-This Master's research project aims to build upon the recent modernization by significantly enhancing the **usability, accessibility, reliability, and extensibility** of FERS. The overarching goal is to transform FERS into a more robust, user-friendly, and versatile tool for both seasoned radar researchers and newcomers to the field, including educational use.
+This Master's research project aims to build upon the recent modernization by significantly enhancing the **usability, reliability, and extensibility** of FERS. The overarching goal is to transform FERS into a more robust, user-friendly, and versatile tool for both seasoned radar researchers and newcomers to the field.
 
-The key objectives for this MSc research include:
+The key objectives for this MSc research have been refined to focus on two high-impact areas: delivering a best-in-class user experience for scenario creation, and expanding the core simulation engine's capabilities and physical accuracy.
 
-1.  **Comprehensive Evaluation and Validation:**
-    *   Conduct a thorough review of all existing FERS functionality, including its behavior in edge-case scenarios.
-    *   Develop and expand robust unit and scenario-based test cases to rigorously validate the simulator's outputs against theoretical predictions and, where possible, real-world data (especially for new features like FMCW).
-    *   Identify and address known limitations and bugs within the existing codebase (see Development Roadmap for specifics).
+1.  **Revolutionize Usability with the FERS World Builder UI:**
+    *   **Objective:** Develop an intuitive, standalone desktop application for creating, configuring, and visualizing FERS simulation scenarios. The goal is to eliminate the steep learning curve associated with manually writing complex XML files.
+    *   **Technology:** The UI will be built using a modern web-based stack (React/CesiumJS/Electron) to provide a responsive user interface and a high-fidelity, interactive 3D globe for geolocated scenario building.
+    *   **Core Functionality:** The UI will act as a powerful "World Builder," enabling users to visually place and configure platforms, manage motion paths, and receive immediate visual feedback on their scenario setup. It will handle the full import and export of FERS XML configuration files and will be able to run the FERS backend directly.
 
-2.  **Enhanced Usability and Accessibility:**
-    *   **3D World Builder UI:** Develop an intuitive graphical user interface (GUI) for creating and configuring simulation scenarios (platforms, targets, environments). This will likely be achieved using the Godot game engine or a lightweight in-browser custom solution.
-    *   **Simulation Replay/Animation:** Implement a feature to visualize simulation results dynamically, allowing users to replay the interaction of targets, transmitters, receivers, and signals step-by-step or with playback controls.
-    *   **In-Software Asset Creation:** Provide UI-driven tools for creating basic input signals (e.g., chirps), defining target RCS characteristics, and specifying antenna patterns directly within the FERS package, reducing reliance on external files for simple cases.
-    *   **Integrated KML Visualizer:** Integrate the existing standalone KML visualizer into the main FERS package for streamlined scenario visualization.
+2.  **Enhance Simulation Engine Reliability and Capabilities:**
+    *   **FMCW Radar Mode Implementation:** Implement robust, end-to-end support for Frequency-Modulated Continuous Wave (FMCW) radar simulations. This is the top-priority feature addition, requiring the development of an internal de-chirping model to ensure accurate signal-level simulation.
+    *   **Address Core Architectural Limitations:** A significant part of the research involves moving FERS beyond its academic origins by refactoring critical parts of the simulation engine. This includes:
+        *   Fixing the physically inaccurate waveform transformations in moving transmitter scenarios.
+        *   Redesigning flawed oscillator offset models to correctly simulate multi-static systems.
+        *   Replacing the inefficient "long pulse" hack for CW mode with a native implementation.
+        *   Validating and improving the reliability of the core noise models and receiver signal chain.
 
-3.  **Expanded Simulation Capabilities:**
-    *   **FMCW Radar Mode:** Implement robust support for Frequency-Modulated Continuous Wave (FMCW) radar simulations, including necessary signal processing for range and Doppler extraction.
-    *   **Basic Clutter Models:** Introduce initial models for simulating environmental clutter (e.g., surface or volume clutter) beyond the current method of defining many individual targets.
-    *   **Multiple Multipath Surfaces:** Extend the multipath model to allow for more than one reflecting surface, increasing the realism of propagation modeling.
+3.  **Improve Project Accessibility and Maintainability:**
+    *   **Integrated KML Visualization:** The standalone KML generation tool has been refactored and fully integrated into the FERS backend, providing a streamlined option for visualizing scenarios in external tools like Google Earth.
+    *   **Comprehensive Validation:** Develop and expand robust unit and scenario-based test cases to rigorously validate all new features and core model enhancements against theoretical predictions.
+    *   **Streamline Codebase:** Fully remove the deprecated legacy Python integration to simplify the build process and eliminate maintenance overhead.
 
-4.  **Improved Extensibility and Maintainability:**
-    *   Address critical items from the "EEE4022S Future Work" list, such as optimizing HDF5 output and exploring C++20/23 Modules.
-    *   Refactor identified problematic areas in the codebase to improve clarity, efficiency, and robustness (e.g., noise generation, up/downsampling).
-
-By achieving these objectives, this research will produce an enhanced version of FERS that is not only more powerful but also significantly easier to learn, use, and extend, thereby fostering its adoption within the RRSG and the broader radar community.
+By achieving these focused objectives, this research will produce an enhanced version of FERS that is not only more powerful and physically accurate but also significantly easier to learn, use, and extend, fostering its adoption within the RRSG and the broader radar community.
