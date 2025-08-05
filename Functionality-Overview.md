@@ -1,6 +1,10 @@
-This section of the wiki documents the evaluated existing functionality of the Flexible Extensible Radar Simulator (FERS) as of May 25th, 2025.
+## About the Functionality Overview
 
-This evaluation covers the capabilities present after the C++20/23 modernization effort and serves as the baseline for further development focusing on usability, validation, and feature extension.
+A major part of the current work involves understanding the baseline system before extending it. The [[Functionality Overview]] page provides an entry point to a comprehensive breakdown of FERS's capabilities as of May 25th, 2025. This section covers:
+
+*   Identified features (Radar Modes, Target/Antenna Models, Physics, etc.)
+*   Implementation details and underlying assumptions derived from code review and testing.
+*   Known limitations and potential areas for future improvement or validation.
 
 ---
 
